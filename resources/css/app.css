@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/*
+ * JPeps palette: powder blue (main), white, and baby pink accents.
+ */
+@theme {
+    --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Quicksand', 'Nunito', ui-sans-serif, system-ui, sans-serif;
+
+    --color-powder-50: #f3fafc;
+    --color-powder-100: #e3f3f7;
+    --color-powder-200: #cbe9f0;
+    --color-powder-300: #b0dfe6;
+    --color-powder-400: #86c8d6;
+    --color-powder-500: #5eafc2;
+    --color-powder-600: #4492a6;
+    --color-powder-700: #397788;
+    --color-powder-800: #326270;
+    --color-powder-900: #2c525e;
+
+    --color-blush-50: #fff6f8;
+    --color-blush-100: #fde9ef;
+    --color-blush-200: #fbd5e0;
+    --color-blush-300: #f7b9cb;
+    --color-blush-400: #f094af;
+    --color-blush-500: #e46f92;
+    --color-blush-600: #cc4f76;
+}
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-powder-600 px-5 py-2.5 text-sm font-bold text-white shadow-sm shadow-powder-600/20 transition hover:bg-powder-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-powder-600 disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .btn-pink {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-blush-400 px-5 py-2.5 text-sm font-bold text-white shadow-sm shadow-blush-400/30 transition hover:bg-blush-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blush-500;
+    }
+
+    .btn-outline {
+        @apply inline-flex items-center justify-center gap-2 rounded-full border border-powder-300 bg-white px-5 py-2.5 text-sm font-bold text-powder-800 transition hover:bg-powder-50;
+    }
+
+    .field {
+        @apply block w-full rounded-xl border border-powder-200 bg-white px-4 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-powder-400 focus:ring-4 focus:ring-powder-100 focus:outline-none;
+    }
+
+    .field-label {
+        @apply mb-1.5 block text-sm font-bold text-slate-700;
+    }
+
+    .card {
+        @apply rounded-3xl bg-white shadow-sm ring-1 ring-powder-100;
+    }
+}
