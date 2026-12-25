@@ -77,8 +77,10 @@
             <div>
                 <p class="font-bold text-slate-800">Contact</p>
                 <ul class="mt-2 space-y-1 text-slate-500">
-                    <li>{{ config('shop.contact_phone') }}</li>
-                    <li>{{ config('shop.contact_email') }}</li>
+                    @if (config('shop.contact_phone'))
+                        <li>{{ config('shop.contact_phone') }}</li>
+                    @endif
+                    <li><a href="mailto:{{ config('shop.contact_email') }}" class="hover:text-powder-700">{{ config('shop.contact_email') }}</a></li>
                 </ul>
             </div>
         </div>

@@ -32,7 +32,11 @@ If you haven't yet, please pay **{{ \App\Models\Product::peso($order->total) }}*
 <img src="{{ asset('images/bdo-qr.jpg') }}" alt="BDO InstaPay QR code" width="200">
 @endif
 
+@if (config('shop.contact_phone'))
 Questions? Call or text us at {{ config('shop.contact_phone') }} or reply to this email.
+@else
+Questions? Email us at {{ config('shop.contact_email') }} or reply to this email.
+@endif
 
 Thank you for shopping with us!<br>
 {{ config('app.name') }}

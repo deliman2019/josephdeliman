@@ -11,9 +11,9 @@ return [
     |
     */
 
-    'contact_phone' => env('SHOP_CONTACT_PHONE', '0917 000 0000'),
+    'contact_phone' => env('SHOP_CONTACT_PHONE'),
 
-    'contact_email' => env('SHOP_CONTACT_EMAIL', 'hello@jpeps.ph'),
+    'contact_email' => env('SHOP_CONTACT_EMAIL', 'assej318@gmail.com'),
 
     'gcash_number' => env('SHOP_GCASH_NUMBER', '0917 000 0000'),
 
