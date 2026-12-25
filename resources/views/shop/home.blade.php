@@ -7,7 +7,7 @@
             <div>
                 <span class="inline-flex rounded-full bg-white/80 px-3 py-1 text-xs font-extrabold tracking-wide text-emerald-600 ring-1 ring-emerald-200">🔬 Third-party lab tested</span>
                 <h1 class="mt-4 font-display text-4xl leading-tight font-bold text-powder-900 sm:text-5xl">Lab-tested purity,<br>gently priced.</h1>
-                <p class="mt-4 max-w-md text-base text-slate-600">Our batches are independently tested at <strong class="text-slate-700">99.5%+ purity</strong>, and you can see every report. Each set comes with its syringes included. Pay by GCash, bank transfer (BDO) or TikTok.</p>
+                <p class="mt-4 max-w-md text-base text-slate-600">Our batches are independently tested at <strong class="text-slate-700">99.5%+ purity</strong>, and you can see every report. Each set comes with its syringes included. Pay by GCash, bank transfer (BDO) or MariBank.</p>
                 <div class="mt-7 flex flex-wrap gap-3">
                     <a href="{{ route('shop.index') }}" class="btn-primary px-7 py-3">Shop all sets</a>
                     <a href="{{ route('coa') }}" class="btn-outline px-7 py-3">View COA</a>
@@ -94,7 +94,7 @@
         <div class="card grid gap-6 bg-gradient-to-br from-white to-powder-50 p-6 sm:grid-cols-3 sm:p-10">
             @foreach ([
                 ['1', 'Pick your set', 'Browse the shop and add the sets you need to your cart.'],
-                ['2', 'Check out', 'Enter your delivery details and choose GCash, bank transfer (BDO) or TikTok, then scan the QR code to pay.'],
+                ['2', 'Check out', 'Enter your delivery details and choose GCash, bank transfer (BDO) or MariBank, then scan the QR code to pay.'],
                 ['3', 'We confirm & ship', 'We message you to confirm your order, then pack and send it out.'],
             ] as [$number, $heading, $text])
                 <div>

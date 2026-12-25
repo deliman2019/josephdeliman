@@ -39,7 +39,7 @@
                     @error('payment_method') <p class="mt-1 text-xs font-semibold text-blush-600">{{ $message }}</p> @enderror
                     <x-payment-qr method="gcash" class="mt-3 hidden group-has-[input[value=gcash]:checked]:flex" />
                     <x-payment-qr method="bank" class="mt-3 hidden group-has-[input[value=bank]:checked]:flex" />
-                    <x-payment-qr method="tiktok" class="mt-3 hidden group-has-[input[value=tiktok]:checked]:flex" />
+                    <x-payment-qr method="maribank" class="mt-3 hidden group-has-[input[value=maribank]:checked]:flex" />
                 </fieldset>
 
                 <div>

@@ -22,7 +22,7 @@
                     @if ($product->inclusion)
                         <li class="flex items-center gap-2"><span class="flex size-6 items-center justify-center rounded-full bg-blush-100 text-blush-500">✓</span> Comes with {{ $product->inclusion }}</li>
                     @endif
-                    <li class="flex items-center gap-2"><span class="flex size-6 items-center justify-center rounded-full bg-blush-100 text-blush-500">✓</span> Pay by GCash, bank transfer (BDO) or TikTok</li>
+                    <li class="flex items-center gap-2"><span class="flex size-6 items-center justify-center rounded-full bg-blush-100 text-blush-500">✓</span> Pay by GCash, bank transfer (BDO) or MariBank</li>
                     <li class="flex items-center gap-2">
                         @if ($product->isInStock())
                             <span class="flex size-6 items-center justify-center rounded-full bg-powder-100 text-powder-700">●</span>

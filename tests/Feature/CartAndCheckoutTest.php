@@ -144,22 +144,27 @@ class CartAndCheckoutTest extends TestCase
         $this->assertSame('Cash on delivery', Order::factory()->create(['payment_method' => 'cod'])->paymentLabel());
     }
 
-    public function test_customers_can_choose_to_pay_via_tiktok_and_see_the_qr(): void
+    public function test_older_tiktok_orders_keep_their_label(): void
+    {
+        $this->assertSame('TikTok', Order::factory()->create(['payment_method' => 'tiktok'])->paymentLabel());
+    }
+
+    public function test_customers_can_choose_to_pay_via_maribank_and_see_the_qr(): void
     {
         $product = Product::factory()->create(['price' => 1300, 'stock' => 5]);
         $this->post(route('cart.store', $product));
         Mail::fake();
 
-        $this->get(route('checkout.create'))->assertOk()->assertSee('value="tiktok"', false)->assertSee('images/tiktok-qr.png');
+        $this->get(route('checkout.create'))->assertOk()->assertSee('value="maribank"', false)->assertSee('images/maribank-qr.png')->assertDontSee('value="tiktok"', false);
 
-        $this->post(route('checkout.store'), $this->deliveryDetails(['payment_method' => 'tiktok']));
+        $this->post(route('checkout.store'), $this->deliveryDetails(['payment_method' => 'maribank']));
 
         $order = Order::sole();
-        $this->assertSame('tiktok', $order->payment_method);
-        $this->assertSame('TikTok', $order->paymentLabel());
+        $this->assertSame('maribank', $order->payment_method);
+        $this->assertSame('MariBank', $order->paymentLabel());
         $this->get(route('orders.show', $order))->assertOk()
-            ->assertSee('Pay via TikTok')
-            ->assertSee('images/tiktok-qr.png')
+            ->assertSee('Pay via MariBank')
+            ->assertSee('images/maribank-qr.png')
             ->assertSee($order->reference);
     }
 }

@@ -45,7 +45,7 @@ class Order extends Model
     public const PAYMENT_METHODS = [
         'gcash' => 'GCash',
         'bank' => 'Bank transfer',
-        'tiktok' => 'TikTok',
+        'maribank' => 'MariBank',
     ];
 
     /**
@@ -55,6 +55,7 @@ class Order extends Model
      */
     public const RETIRED_PAYMENT_METHODS = [
         'cod' => 'Cash on delivery',
+        'tiktok' => 'TikTok',
     ];
 
     /**

@@ -20,14 +20,14 @@
             'scan' => 'Open your <strong>bank app</strong> and scan this InstaPay QR. BDO to BDO transfers are free; other banks may charge a small fee.',
             'pay' => 'Transfer',
         ],
-        'tiktok' => [
-            'title' => 'Pay via TikTok',
-            'image' => 'images/tiktok-qr.png',
-            'width' => 640,
-            'height' => 687,
-            'alt' => 'TikTok QR code for Jpeppies Cebu',
-            'scan' => 'Open the <strong>TikTok</strong> app and scan this code. It opens <strong>Jpeppies Cebu</strong>.',
-            'pay' => 'Pay',
+        'maribank' => [
+            'title' => 'Pay via MariBank',
+            'image' => 'images/maribank-qr.png',
+            'width' => 590,
+            'height' => 697,
+            'alt' => 'MariBank InstaPay QR code',
+            'scan' => 'Open <strong>MariBank</strong> or any bank or e-wallet app with <strong>InstaPay</strong> and scan this QR.',
+            'pay' => 'Transfer',
         ],
     ];
     $qr = $qrCodes[$method];

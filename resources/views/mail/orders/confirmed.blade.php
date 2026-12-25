@@ -18,6 +18,10 @@ Please prepare **{{ \App\Models\Product::peso($order->total) }}** for cash on de
 If you haven't yet, please send **{{ \App\Models\Product::peso($order->total) }}** by GCash using the QR code below, with **{{ $order->reference }}** as the message.
 
 <img src="{{ asset('images/gcash-qr.jpg') }}" alt="GCash QR code" width="200">
+@elseif ($order->payment_method === 'maribank')
+If you haven't yet, please pay **{{ \App\Models\Product::peso($order->total) }}** by InstaPay using the MariBank QR code below, with **{{ $order->reference }}** as the reference.
+
+<img src="{{ asset('images/maribank-qr.png') }}" alt="MariBank InstaPay QR code" width="200">
 @elseif ($order->payment_method === 'tiktok')
 If you haven't yet, please pay **{{ \App\Models\Product::peso($order->total) }}** through our TikTok shop **Jpeppies Cebu** and send us your order number **{{ $order->reference }}** there.
 
